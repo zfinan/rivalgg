@@ -1,110 +1,185 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Explore competitive gaming, tournament formats and teamwork with Rival.">
-        <title>Leaderboards | Rival</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <a class="skip-link" href="#main">Skip to content</a>
-        <header>
-            <div class="header-inner">
-                <a class="logo" href="index.html" aria-label="Rival home">
-                    <img src="images/rival-logo.png" width="1983" height="793" alt="Rival — Compete. Conquer. Climb.">
-                </a>
-                <nav aria-label="Main navigation">
-                    <a href="index.html">Home</a>
-                    <a href="games.html">Games</a>
-                    <a href="wagers.html">Wagers</a>
-                    <a href="tournaments.html">Tournaments</a>
-                    <a href="teams.html">Teams</a>
-                    <a href="leaderboards.html">Leaderboards</a>
-                    <a href="about.html">About</a>
-                </nav>
-            </div>
-        </header>
-        <main id="main">
-            <section class="page-heading">
-                <p class="eyebrow">04 / STANDINGS</p>
-                <h1>Follow the competition.</h1>
-                <p class="intro">Example results from the Rival Call of Duty practice league.</p>
-            </section>
-            <p class="notice">Sample data only. This table is edited manually and does not update live.</p>
-            <section class="section">
-                <div class="table-wrap">
-                    <table>
-                        <caption>Practice league standings — after six matches per team</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Rank</th>
-                                <th scope="col">Team</th>
-                                <th scope="col">Played</th>
-                                <th scope="col">Won</th>
-                                <th scope="col">Lost</th>
-                                <th scope="col">Points</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr id="nv">
-                                <td>01</td>
-                                <th scope="row"><a href="teams.html">Nova</a></th>
-                                <td>6</td>
-                                <td>5</td>
-                                <td>1</td>
-                                <td>15</td>
-                            </tr>
-                            <tr id="vx">
-                                <td>02</td>
-                                <th scope="row"><a href="teams.html">Vertex</a></th>
-                                <td>6</td>
-                                <td>4</td>
-                                <td>2</td>
-                                <td>12</td>
-                            </tr>
-                            <tr id="pl">
-                                <td>03</td>
-                                <th scope="row"><a href="teams.html">Pulse</a></th>
-                                <td>6</td>
-                                <td>2</td>
-                                <td>4</td>
-                                <td>6</td>
-                            </tr>
-                            <tr id="em">
-                                <td>04</td>
-                                <th scope="row"><a href="teams.html">Ember</a></th>
-                                <td>6</td>
-                                <td>1</td>
-                                <td>5</td>
-                                <td>3</td>
-                            </tr>
-                        </tbody>
-                    </table>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rival leaderboards - players of the week and team rankings.">
+    <title>Leaderboards | Rival</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <a class="logo" href="index.html">
+                <img src="images/rival-logo.png" alt="Rival logo">
+            </a>
+            <nav class="nav">
+                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link" href="games.html">Games</a>
+                <a class="nav-link" href="tournaments.html">Tournaments</a>
+                <a class="nav-link" href="wagers.html">Wagers</a>
+                <a class="nav-link active" href="leaderboards.html">Leaderboards</a>
+                <a class="nav-link" href="teams.html">Teams</a>
+                <a class="nav-link" href="about.html">About</a>
+            </nav>
+            <img class="profile-button" src="images/profile.png" alt="Profile">
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="page-title">
+            <p class="small-title">Standings</p>
+            <h1>Leaderboards</h1>
+            <p>See who earned the most XP this week, and how the teams from every game compare.</p>
+        </section>
+
+        <p class="notice">Sample data only. This page is edited by hand and does not update live.</p>
+
+        <section class="section">
+            <h2>Players of the Week</h2>
+            <p>30 November to 6 December. The weekly board resets every Sunday at midnight.</p>
+            <div class="player-grid">
+                <div class="card player-card first">
+                    <p class="player-rank">#1</p>
+                    <img class="player-image" src="images/profile.png" alt="Profile picture">
+                    <h3>Orbit</h3>
+                    <p class="player-xp">4,820 XP</p>
+                    <p class="player-reward">Reward: £15</p>
                 </div>
-            </section>
-            <section class="reading section">
-                <h2>How the points work</h2>
-                <p>Teams receive three points for a match win and zero points for a loss. Matches have no draws.</p>
-                <ol>
-                    <li>Teams are ranked by total points.</li>
-                    <li>If points are equal, compare the teams’ head-to-head results.</li>
-                    <li>If they are still tied, use a deciding match.</li>
-                </ol>
-                <details>
-                    <summary>Is this the same as the tournament schedule?</summary>
-                    <p>No. This table represents a separate practice league. The cups on the tournaments page use elimination brackets.</p>
-                </details>
-            </section>
-        </main>
-        <footer>
-            <div class="footer-inner">
-                <a class="logo" href="index.html">
-                    <img src="images/rival-logo.png" width="1983" height="793" alt="Rival — Compete. Conquer. Climb.">
-                </a>
-                <p>Compete. Conquer. Climb.<br>All events, teams and results are fictional examples.</p>
-                <a href="about.html">About Rival &rarr;</a>
+                <div class="card player-card">
+                    <p class="player-rank">#2</p>
+                    <img class="player-image" src="images/profile.png" alt="Profile picture">
+                    <h3>Peak</h3>
+                    <p class="player-xp">4,310 XP</p>
+                    <p class="player-reward">Reward: £10</p>
+                </div>
+                <div class="card player-card">
+                    <p class="player-rank">#3</p>
+                    <img class="player-image" src="images/profile.png" alt="Profile picture">
+                    <h3>Tempo</h3>
+                    <p class="player-xp">3,975 XP</p>
+                    <p class="player-reward">Reward: £5</p>
+                </div>
             </div>
-        </footer>
-    </body>
+        </section>
+
+        <section class="section">
+            <h2>Team Rankings</h2>
+            <p>Each team plays matches in its own game. All Rival teams are then ranked together by points.</p>
+            <p class="table-hint">Scroll sideways to see the whole table.</p>
+            <div class="table-box">
+                <table class="league-table">
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Team</th>
+                            <th>Game</th>
+                            <th>Played</th>
+                            <th>Won</th>
+                            <th>Lost</th>
+                            <th>Points</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr id="nova">
+                            <td>1</td>
+                            <td><a href="teams.html">Nova</a></td>
+                            <td>Call of Duty</td>
+                            <td>6</td>
+                            <td>5</td>
+                            <td>1</td>
+                            <td class="money">15</td>
+                        </tr>
+                        <tr id="vertex">
+                            <td>2</td>
+                            <td><a href="teams.html">Vertex</a></td>
+                            <td>Valorant</td>
+                            <td>6</td>
+                            <td>4</td>
+                            <td>2</td>
+                            <td class="money">12</td>
+                        </tr>
+                        <tr id="pulse">
+                            <td>3</td>
+                            <td><a href="teams.html">Pulse</a></td>
+                            <td>Rocket League</td>
+                            <td>6</td>
+                            <td>2</td>
+                            <td>4</td>
+                            <td class="money">6</td>
+                        </tr>
+                        <tr id="ember">
+                            <td>4</td>
+                            <td><a href="teams.html">Ember</a></td>
+                            <td>Rainbow Six Siege</td>
+                            <td>6</td>
+                            <td>1</td>
+                            <td>5</td>
+                            <td class="money">3</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="two-columns">
+                <div class="card box">
+                    <h2>How league points work</h2>
+                    <p>A win is worth three points. A loss is worth zero. There are no draws.</p>
+                    <ol>
+                        <li>Teams are ranked by total points.</li>
+                        <li>If points are equal, the team with fewer games played goes higher.</li>
+                        <li>If they are still tied, the teams share the same rank.</li>
+                    </ol>
+                </div>
+                <div class="card box">
+                    <h2>How to earn XP</h2>
+                    <ul>
+                        <li>Win an XP match: 100 to 200 XP</li>
+                        <li>Win a tournament match: 250 XP</li>
+                        <li>Win a whole tournament: 1,000 XP</li>
+                    </ul>
+                    <a class="btn btn-yellow btn-small" href="wagers.html#xp">Find an XP match</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-columns">
+            <div class="footer-column">
+                <img class="footer-logo" src="images/rival-logo.png" alt="Rival logo">
+                <p>Compete. Conquer. Climb.<br>A student website. All events, players and prices are fictional.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Compete</h3>
+                <ul>
+                    <li><a href="tournaments.html">Tournaments</a></li>
+                    <li><a href="wagers.html">Wagers</a></li>
+                    <li><a href="leaderboards.html">Leaderboards</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Community</h3>
+                <ul>
+                    <li><a href="games.html">Games</a></li>
+                    <li><a href="teams.html">Teams</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="about.html">About Rival</a></li>
+                    <li><a href="about.html#faq">FAQ</a></li>
+                    <li><a href="about.html#community">Community guide</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="footer-bottom">© 2026 Rival. Not affiliated with any game publisher.</p>
+    </footer>
+
+</body>
 </html>

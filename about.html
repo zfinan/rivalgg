@@ -1,76 +1,116 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Explore competitive gaming, tournament formats and teamwork with Rival.">
-        <title>About | Rival</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <a class="skip-link" href="#main">Skip to content</a>
-        
-        <header>
-            <div class="header-inner">
-                <a class="logo" href="index.html" aria-label="Rival home">
-                    <img src="images/rival-logo.png" width="1983" height="793" alt="Rival — Compete. Conquer. Climb.">
-                </a>
-                <nav aria-label="Main navigation">
-                    <a href="index.html">Home</a>
-                    <a href="games.html">Games</a>
-                    <a href="wagers.html">Wagers</a>
-                    <a href="tournaments.html">Tournaments</a>
-                    <a href="teams.html">Teams</a>
-                    <a href="leaderboards.html">Leaderboards</a>
-                    <a href="about.html">About</a>
-                </nav>
-            </div>
-        </header>
-        <main id="main">
-            <section class="page-heading">
-                <p class="eyebrow">05 / ABOUT</p>
-                <h1>Built around better play.</h1>
-                <p class="intro">Discover competitive games and the teamwork behind them with Rival.</p>
-            </section>
-            <section class="about-grid section">
-                <div class="reading">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Rival, our community guide and frequently asked questions.">
+    <title>About | Rival</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <a class="logo" href="index.html">
+                <img src="images/rival-logo.png" alt="Rival logo">
+            </a>
+            <nav class="nav">
+                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link" href="games.html">Games</a>
+                <a class="nav-link" href="tournaments.html">Tournaments</a>
+                <a class="nav-link" href="wagers.html">Wagers</a>
+                <a class="nav-link" href="leaderboards.html">Leaderboards</a>
+                <a class="nav-link" href="teams.html">Teams</a>
+                <a class="nav-link active" href="about.html">About</a>
+            </nav>
+            <img class="profile-button" src="images/profile.png" alt="Profile">
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="page-title">
+            <p class="small-title">About Rival</p>
+            <h1>Built around better play.</h1>
+            <p>Rival helps players find games, enter competitions and meet teammates.</p>
+        </section>
+
+        <section class="section">
+            <div class="two-columns">
+                <div>
                     <h2>Our purpose</h2>
-                    <p>This website helps players explore games, understand competition formats and learn about team roles. It is aimed at people who are curious about organised competitive gaming.</p>
-                    <p>Rival is not affiliated with the publishers of the games mentioned.</p>
+                    <p>This website shows how a competitive gaming platform could work. Players can explore games, compare tournament formats, find wager matches and see how teams rank.</p>
+                    <p>Rival is not affiliated with the publishers of any game shown.</p>
+
                     <h2 id="community">Community guide</h2>
                     <ul>
                         <li>Respect teammates, opponents and organisers.</li>
                         <li>Play fairly and follow the agreed rules.</li>
                         <li>Keep personal information private.</li>
-                        <li>Take breaks and keep gaming balanced with other commitments.</li>
+                        <li>Take breaks and keep gaming balanced with other things in your life.</li>
                     </ul>
                 </div>
-                <aside class="card">
-                    <p class="eyebrow">QUICK ANSWERS</p>
-                    <h2>Good to know.</h2>
+
+                <div class="card box faq" id="faq">
+                    <p class="small-title">Quick answers</p>
+                    <h2>FAQ</h2>
                     <details>
-                        <summary>Can I enter a tournament?</summary>
-                        <p>Registration is not available. The events shown are examples of competition formats.</p>
+                        <summary>Can I really enter a tournament?</summary>
+                        <p>No. This is a student project, so all events are examples only.</p>
                     </details>
                     <details>
-                        <summary>Does the website work offline?</summary>
-                        <p>Yes. All six pages, the stylesheet and all images are included. Only external websites require internet access.</p>
+                        <summary>What is the difference between cash and XP matches?</summary>
+                        <p>Cash matches have an entry fee and a prize. XP matches are free and give you XP for the leaderboard.</p>
+                    </details>
+                    <details>
+                        <summary>What does "Cross-Platform" mean?</summary>
+                        <p>The listing accepts players on compatible platforms with crossplay enabled. In Siege matchmaking, mixed PC and console squads use the PC pool. Rival’s Valorant listings are PC-only.</p>
                     </details>
                     <details>
                         <summary>Are my details collected?</summary>
-                        <p>This downloadable website has no accounts, tracking tools, cookies or forms that collect personal information.</p>
+                        <p>No. The website has no accounts, forms, cookies or tracking.</p>
                     </details>
-                </aside>
-            </section>
-        </main>
-        <footer>
-            <div class="footer-inner">
-                <a class="logo" href="index.html">
-                    <img src="images/rival-logo.png" width="1983" height="793" alt="Rival — Compete. Conquer. Climb.">
-                </a>
-                <p>Compete. Conquer. Climb.<br>All events, teams and results are fictional examples.</p>
-                <a href="about.html">About Rival</a>
+                    <details>
+                        <summary>Does the website work offline?</summary>
+                        <p>Yes. All pages, the stylesheet and the images are included. Only the links to official game websites need the internet.</p>
+                    </details>
+                </div>
             </div>
-        </footer>
-    </body>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-columns">
+            <div class="footer-column">
+                <img class="footer-logo" src="images/rival-logo.png" alt="Rival logo">
+                <p>Compete. Conquer. Climb.<br>A student website. All events, players and prices are fictional.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Compete</h3>
+                <ul>
+                    <li><a href="tournaments.html">Tournaments</a></li>
+                    <li><a href="wagers.html">Wagers</a></li>
+                    <li><a href="leaderboards.html">Leaderboards</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Community</h3>
+                <ul>
+                    <li><a href="games.html">Games</a></li>
+                    <li><a href="teams.html">Teams</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="about.html">About Rival</a></li>
+                    <li><a href="about.html#faq">FAQ</a></li>
+                    <li><a href="about.html#community">Community guide</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="footer-bottom">© 2026 Rival. Not affiliated with any game publisher.</p>
+    </footer>
+
+</body>
 </html>

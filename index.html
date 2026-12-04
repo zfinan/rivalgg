@@ -1,121 +1,377 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Explore competitive gaming, tournament formats and teamwork with Rival.">
-        <title>Home | Rival</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <a class="skip-link" href="#main">Skip to content</a>
-        <header>
-            <div class="header-inner">
-                <a class="logo" href="index.html" aria-label="Rival home">
-                    <img src="images/rival-logo.png" width="1983" height="793" alt="Rival — Compete. Conquer. Climb.">
-                </a>
-                <nav aria-label="Main navigation">
-                    <a href="index.html">Home</a>
-                    <a href="games.html">Games</a>
-                    <a href="wagers.html">Wagers</a>
-                    <a href="tournaments.html">Tournaments</a>
-                    <a href="teams.html">Teams</a>
-                    <a href="leaderboards.html">Leaderboards</a>
-                    <a href="about.html">About</a>
-                </nav>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rival - competitive gaming tournaments, wager matches and leaderboards.">
+    <title>Home | Rival</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <a class="logo" href="index.html">
+                <img src="images/rival-logo.png" alt="Rival logo">
+            </a>
+            <nav class="nav">
+                <a class="nav-link active" href="index.html">Home</a>
+                <a class="nav-link" href="games.html">Games</a>
+                <a class="nav-link" href="tournaments.html">Tournaments</a>
+                <a class="nav-link" href="wagers.html">Wagers</a>
+                <a class="nav-link" href="leaderboards.html">Leaderboards</a>
+                <a class="nav-link" href="teams.html">Teams</a>
+                <a class="nav-link" href="about.html">About</a>
+            </nav>
+            <img class="profile-button" src="images/profile.png" alt="Profile">
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <div class="hero-text">
+                <p class="small-title">Compete. Conquer. Climb.</p>
+                <h1>Play the games you love. <span class="highlight">Win prizes.</span></h1>
+                <p>Join tournaments, take on other players in wager matches and climb the Rival leaderboards.</p>
+                <div class="hero-buttons">
+                    <a class="btn btn-yellow" href="tournaments.html">Browse Tournaments</a>
+                    <a class="btn btn-outline" href="wagers.html">Find a Match</a>
+                </div>
             </div>
-        </header>
-        <main id="main">
-            <section class="hero">
-                <div class="hero-copy">
-                    <p class="eyebrow">COMPETE. CONQUER. CLIMB.</p>
-                    <h1>Find your team.<br>Make your mark<span>.</span></h1>
-                    <p>Explore competitive games, discover tournament formats and see what makes a great team.</p>
-                    <a class="button" href="tournaments.html">Explore tournaments</a>
-                    <a class="secondary-link" href="games.html">Find your game</a>
-                </div>
-                <figure class="hero-art">
-                    <img src="images/call-of-duty.png" width="1024" height="1024" alt="Call of Duty artwork featuring a squad of three soldiers">
-                    <figcaption>FIND YOUR SQUAD. PLAY YOUR PART.</figcaption>
-                </figure>
-            </section>
-            <section class="section">
-                <div class="section-title">
-                    <div>
-                        <p class="eyebrow">PICK YOUR ARENA</p>
-                        <h2>Your game. Your next challenge.</h2>
-                    </div>
-                    <a href="games.html">All game guides</a>
-                </div>
-                <div class="game-strip">
-                    <a class="game-tile" href="games.html#call-of-duty">
-                        <img src="images/call-of-duty.png" width="1024" height="1024" alt="" loading="lazy">
-                        <span>Call of Duty</span>
-                    </a>
-                    <a class="game-tile" href="games.html#valorant">
-                        <img src="images/valorant.png" width="1024" height="1024" alt="" loading="lazy">
-                        <span>Valorant</span>
-                    </a>
-                    <a class="game-tile" href="games.html#cs2">
-                        <img src="images/cs2.png" width="447" height="447" alt="" loading="lazy">
-                        <span>Counter-Strike 2</span>
-                    </a>
-                    <a class="game-tile" href="games.html#r6">
-                        <img src="images/r6.png" width="1024" height="1024" alt="" loading="lazy">
-                        <span>Rainbow Six Siege</span>
-                    </a>
-                    <a class="game-tile" href="games.html#warzone">
-                        <img src="images/warzone.png" width="1024" height="1024" alt="" loading="lazy">
-                        <span>Warzone</span>
-                    </a>
-                </div>
-            </section>
-            <section class="section">
-                <div class="section-title">
-                    <div>
-                        <p class="eyebrow">YOUR NEXT MOVE</p>
-                        <h2>Get into the game.</h2>
-                    </div>
-                    <p>Start here. Build from there.</p>
-                </div>
-                <div class="cards">
-                    <article class="card">
-                        <p class="card-number">01 / DISCOVER</p>
-                        <h3>Choose your game</h3>
-                        <p>Explore competitive games and the different skills they reward.</p>
-                        <a class="text-link" href="games.html">Explore games</a>
-                    </article>
-                    <article class="card">
-                        <p class="card-number">02 / COMPETE</p>
-                        <h3>Know the format</h3>
-                        <p>Learn how our example cups work before the first map begins.</p>
-                        <a class="text-link" href="tournaments.html">View tournaments</a>
-                    </article>
-                    <article class="card">
-                        <p class="card-number">03 / CONNECT</p>
-                        <h3>Meet the teams</h3>
-                        <p>Discover team roles, play styles and example rosters.</p>
-                        <a class="text-link" href="teams.html">Explore teams</a>
-                    </article>
-                </div>
-            </section>
-            <section class="callout">
+            <img class="hero-image" src="images/call-of-duty.png" alt="Call of Duty soldier artwork">
+        </section>
+
+        <p class="notice">This is a prototype website. All tournaments, players, prizes and results are fictional.</p>
+
+        <section class="section">
+            <div class="section-heading">
                 <div>
-                    <p class="eyebrow">SMALL HABITS. BETTER GAMES.</p>
-                    <h2>Good teammates make the difference.</h2>
-                    <p>Communicate clearly, respect your opponents and learn from every match.</p>
+                    <p class="small-title">Starting soon</p>
+                    <h2>Featured Tournaments</h2>
                 </div>
-                <a class="button outline" href="about.html#community">Our community guide</a>
-            </section>
-        </main>
-        <footer>
-            <div class="footer-inner">
-                <a class="logo" href="index.html">
-                    <img src="images/rival-logo.png" width="1983" height="793" alt="Rival — Compete. Conquer. Climb.">
-                </a>
-                <p>Compete. Conquer. Climb.<br>All events, teams and results are fictional examples.</p>
-                <a href="about.html">About Rival</a>
+                <a href="tournaments.html">View all tournaments</a>
             </div>
-        </footer>
-    </body>
+
+            <div class="tournament-grid">
+                <article class="card tournament-card">
+                    <img class="tournament-image" src="images/call-of-duty.png" alt="Call of Duty">
+                    <div class="tournament-body">
+                        <p class="prize">£80</p>
+                        <p class="prize-label">PRIZE POOL</p>
+                        <span class="badge">Cross-Platform</span>
+                        <span class="badge">EU</span>
+                        <h3 class="tournament-title">Respawn Cup: 4v4 Hardpoint</h3>
+                        <ul class="info-list">
+                            <li>Entry: £5 per player</li>
+                            <li>Skill: All skills</li>
+                            <li>Starts: Saturday 7pm</li>
+                        </ul>
+                        <a class="btn btn-yellow btn-small btn-full" href="tournaments.html#respawn-cup">View</a>
+                    </div>
+                </article>
+
+                <article class="card tournament-card">
+                    <img class="tournament-image" src="images/valorant.png" alt="Valorant">
+                    <div class="tournament-body">
+                        <p class="prize">£50</p>
+                        <p class="prize-label">PRIZE POOL</p>
+                        <span class="badge">PC</span>
+                        <span class="badge">EU</span>
+                        <h3 class="tournament-title">Tactical Cup: 5v5 Best of 1</h3>
+                        <ul class="info-list">
+                            <li>Entry: £5 per player</li>
+                            <li>Skill: All skills</li>
+                            <li>Starts: Sunday 6pm</li>
+                        </ul>
+                        <a class="btn btn-yellow btn-small btn-full" href="tournaments.html#tactical-cup">View</a>
+                    </div>
+                </article>
+
+                <article class="card tournament-card">
+                    <img class="tournament-image" src="images/rocket-league.png" alt="Rocket League">
+                    <div class="tournament-body">
+                        <p class="prize">£20</p>
+                        <p class="prize-label">PRIZE POOL</p>
+                        <span class="badge">Cross-Platform</span>
+                        <span class="badge badge-yellow">FREE</span>
+                        <h3 class="tournament-title">Duos Cup: 2v2 Best of 5</h3>
+                        <ul class="info-list">
+                            <li>Entry: Free</li>
+                            <li>Skill: Beginner</li>
+                            <li>Starts: Friday 8pm</li>
+                        </ul>
+                        <a class="btn btn-yellow btn-small btn-full" href="tournaments.html#duos-cup">View</a>
+                    </div>
+                </article>
+
+                <article class="card tournament-card">
+                    <img class="tournament-image" src="images/warzone.png" alt="Warzone">
+                    <div class="tournament-body">
+                        <p class="prize">£120</p>
+                        <p class="prize-label">PRIZE POOL</p>
+                        <span class="badge">Cross-Platform</span>
+                        <span class="badge">EU</span>
+                        <h3 class="tournament-title">Drop Zone: Quads Kill Race</h3>
+                        <ul class="info-list">
+                            <li>Entry: £5 per player</li>
+                            <li>Skill: Intermediate</li>
+                            <li>Starts: Saturday 9pm</li>
+                        </ul>
+                        <a class="btn btn-yellow btn-small btn-full" href="tournaments.html#drop-zone">View</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-heading">
+                <div>
+                    <p class="small-title">Pick your arena</p>
+                    <h2>Games</h2>
+                </div>
+                <a href="games.html">All games</a>
+            </div>
+
+            <div class="game-grid">
+                <a class="card game-card" href="games.html#call-of-duty">
+                    <img src="images/call-of-duty.png" alt="">
+                    <p class="game-name">Call of Duty</p>
+                    <div class="platforms"><span class="badge">Cross-Platform</span></div>
+                </a>
+                <a class="card game-card" href="games.html#warzone">
+                    <img src="images/warzone.png" alt="">
+                    <p class="game-name">Warzone</p>
+                    <div class="platforms"><span class="badge">Cross-Platform</span></div>
+                </a>
+                <a class="card game-card" href="games.html#valorant">
+                    <img src="images/valorant.png" alt="">
+                    <p class="game-name">Valorant</p>
+                    <div class="platforms"><span class="badge">PC</span></div>
+                </a>
+                <a class="card game-card" href="games.html#cs2">
+                    <img src="images/cs2.png" alt="">
+                    <p class="game-name">Counter-Strike 2</p>
+                    <div class="platforms"><span class="badge">PC</span></div>
+                </a>
+                <a class="card game-card" href="games.html#r6">
+                    <img src="images/r6.png" alt="">
+                    <p class="game-name">Rainbow Six Siege</p>
+                    <div class="platforms"><span class="badge">Cross-Platform</span></div>
+                </a>
+                <a class="card game-card" href="games.html#rocket-league">
+                    <img src="images/rocket-league.png" alt="">
+                    <p class="game-name">Rocket League</p>
+                    <div class="platforms"><span class="badge">Cross-Platform</span></div>
+                </a>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-heading">
+                <div>
+                    <p class="small-title">Head to head</p>
+                    <h2>Open Wager Matches</h2>
+                </div>
+                <a href="wagers.html">Open the matchfinder</a>
+            </div>
+
+            <p class="table-hint">Scroll sideways to see the whole table.</p>
+
+            <div class="table-box">
+                <table class="match-table">
+                    <thead>
+                        <tr>
+                            <th>Game</th>
+                            <th>Match</th>
+                            <th>Team size</th>
+                            <th>Entry</th>
+                            <th>Prize</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><img class="table-image" src="images/call-of-duty.png" alt="">Call of Duty</td>
+                            <td>Search and Destroy, Best of 3</td>
+                            <td>2v2</td>
+                            <td>£5</td>
+                            <td class="money">£20</td>
+                            <td><a class="btn btn-yellow btn-small" href="wagers.html#cod-snd">View</a></td>
+                        </tr>
+                        <tr>
+                            <td><img class="table-image" src="images/valorant.png" alt="">Valorant</td>
+                            <td>Skirmish, first to 10 rounds</td>
+                            <td>1v1</td>
+                            <td>£2</td>
+                            <td class="money">£4</td>
+                            <td><a class="btn btn-yellow btn-small" href="wagers.html#val-duel">View</a></td>
+                        </tr>
+                        <tr>
+                            <td><img class="table-image" src="images/rocket-league.png" alt="">Rocket League</td>
+                            <td>Standard, Best of 5</td>
+                            <td>3v3</td>
+                            <td>£5</td>
+                            <td class="money">£30</td>
+                            <td><a class="btn btn-yellow btn-small" href="wagers.html#rl-standard">View</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="stats">
+                <div class="card stat">
+                    <p class="stat-number">12,450</p>
+                    <p class="stat-label">Matches played</p>
+                </div>
+                <div class="card stat">
+                    <p class="stat-number">£48,900</p>
+                    <p class="stat-label">Prizes paid</p>
+                </div>
+                <div class="card stat">
+                    <p class="stat-number">36</p>
+                    <p class="stat-label">Active tournaments</p>
+                </div>
+                <div class="card stat">
+                    <p class="stat-number">2.1M</p>
+                    <p class="stat-label">XP earned</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <p class="small-title">New here?</p>
+            <h2>How Rival works</h2>
+            <div class="steps">
+                <div class="card step">
+                    <p class="step-number">01</p>
+                    <h3>Choose your game</h3>
+                    <p>Pick from six competitive games and see which ones suit your style.</p>
+                </div>
+                <div class="card step">
+                    <p class="step-number">02</p>
+                    <h3>Pick a match</h3>
+                    <p>Find a tournament or a wager match against players of your level.</p>
+                </div>
+                <div class="card step">
+                    <p class="step-number">03</p>
+                    <h3>Play and climb</h3>
+                    <p>Report your result, collect your prize and earn XP to climb the leaderboard.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-heading">
+                <div>
+                    <p class="small-title">Weekly leaderboard</p>
+                    <h2>Players of the Week</h2>
+                </div>
+                <a href="leaderboards.html">Full leaderboard</a>
+            </div>
+
+            <div class="player-grid">
+                <div class="card player-card first">
+                    <p class="player-rank">#1</p>
+                    <img class="player-image" src="images/profile.png" alt="Profile picture">
+                    <h3>Orbit</h3>
+                    <p class="player-xp">4,820 XP</p>
+                    <p class="player-reward">Reward: £15</p>
+                </div>
+                <div class="card player-card">
+                    <p class="player-rank">#2</p>
+                    <img class="player-image" src="images/profile.png" alt="Profile picture">
+                    <h3>Peak</h3>
+                    <p class="player-xp">4,310 XP</p>
+                    <p class="player-reward">Reward: £10</p>
+                </div>
+                <div class="card player-card">
+                    <p class="player-rank">#3</p>
+                    <img class="player-image" src="images/profile.png" alt="Profile picture">
+                    <h3>Tempo</h3>
+                    <p class="player-xp">3,975 XP</p>
+                    <p class="player-reward">Reward: £5</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <p class="small-title">What's new</p>
+            <h2>Latest News</h2>
+            <div class="news-grid">
+                <article class="card news-card">
+                    <img src="images/r6.png" alt="Rainbow Six Siege">
+                    <div class="news-text">
+                        <p class="news-date">1 December 2026</p>
+                        <h3>Rainbow Six Siege wagers are here</h3>
+                        <p>You can now set up 1v1, 2v2 and 5v5 Siege matches in the matchfinder.</p>
+                        <a href="wagers.html#r6-series">Read more</a>
+                    </div>
+                </article>
+                <article class="card news-card">
+                    <img src="images/cs2.png" alt="Counter-Strike 2">
+                    <div class="news-text">
+                        <p class="news-date">24 November 2026</p>
+                        <h3>New free entry cups every Friday</h3>
+                        <p>Free tournaments are a great way to try competitive play with no cost.</p>
+                        <a href="tournaments.html#free">Read more</a>
+                    </div>
+                </article>
+                <article class="card news-card">
+                    <img src="images/profile.png" alt="Player profile">
+                    <div class="news-text">
+                        <p class="news-date">17 November 2026</p>
+                        <h3>Two teams are recruiting</h3>
+                        <p>Looking for a squad? See which teams have open spaces this month.</p>
+                        <a href="teams.html">Read more</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="banner">
+                <h2>Ready to compete?</h2>
+                <p>Find a tournament, pick your team and start climbing the leaderboard.</p>
+                <a class="btn btn-black" href="tournaments.html">Browse Tournaments</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-columns">
+            <div class="footer-column">
+                <img class="footer-logo" src="images/rival-logo.png" alt="Rival logo">
+                <p>Compete. Conquer. Climb.<br>A student website. All events, players and prices are fictional.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Compete</h3>
+                <ul>
+                    <li><a href="tournaments.html">Tournaments</a></li>
+                    <li><a href="wagers.html">Wagers</a></li>
+                    <li><a href="leaderboards.html">Leaderboards</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Community</h3>
+                <ul>
+                    <li><a href="games.html">Games</a></li>
+                    <li><a href="teams.html">Teams</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="about.html">About Rival</a></li>
+                    <li><a href="about.html#faq">FAQ</a></li>
+                    <li><a href="about.html#community">Community guide</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="footer-bottom">© 2026 Rival. Not affiliated with any game publisher.</p>
+    </footer>
+
+</body>
 </html>

@@ -1,195 +1,328 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Explore competitive gaming, tournament formats and teamwork with Rival.">
-        <title>Tournaments | Rival</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <a class="skip-link" href="#main">Skip to content</a>
-        
-        <header>
-            <div class="header-inner">
-                <a class="logo" href="index.html" aria-label="Rival home">
-                    <img src="images/rival-logo.png" width="1983" height="793" alt="Rival — Compete. Conquer. Climb.">
-                </a>
-                <nav aria-label="Main navigation">
-                    <a href="index.html">Home</a>
-                    <a href="games.html">Games</a>
-                    <a href="wagers.html">Wagers</a>
-                    <a href="tournaments.html">Tournaments</a>
-                    <a href="teams.html">Teams</a>
-                    <a href="leaderboards.html">Leaderboards</a>
-                    <a href="about.html">About</a>
-                </nav>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rival tournaments - featured, free entry and elite competitions.">
+    <title>Tournaments | Rival</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <a class="logo" href="index.html">
+                <img src="images/rival-logo.png" alt="Rival logo">
+            </a>
+            <nav class="nav">
+                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link" href="games.html">Games</a>
+                <a class="nav-link active" href="tournaments.html">Tournaments</a>
+                <a class="nav-link" href="wagers.html">Wagers</a>
+                <a class="nav-link" href="leaderboards.html">Leaderboards</a>
+                <a class="nav-link" href="teams.html">Teams</a>
+                <a class="nav-link" href="about.html">About</a>
+            </nav>
+            <img class="profile-button" src="images/profile.png" alt="Profile">
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="page-title">
+            <p class="small-title">Compete</p>
+            <h1>Tournaments</h1>
+            <p>Most tournaments use a single-elimination bracket. In Drop Zone, the squad with the most points across three games wins.</p>
+            <p>Each prize pool is set by Rival before sign-ups open and does not change with the number of entries. Rival pays the prizes for free entry cups.</p>
+        </section>
+
+        <p class="notice">Demo listings only. These tournaments are fictional and you cannot really enter them.</p>
+
+        <div class="filter-bar">
+            <a class="filter-link" href="#featured">Featured</a>
+            <a class="filter-link" href="#free">Free Entry</a>
+            <a class="filter-link" href="#elite">Elite</a>
+        </div>
+
+        <section class="section" id="featured">
+            <h2>Featured</h2>
+            <div class="tournament-grid">
+
+                <article class="card tournament-card" id="respawn-cup">
+                    <img class="tournament-image" src="images/call-of-duty.png" alt="Call of Duty">
+                    <div class="tournament-body">
+                        <p class="prize">£80</p>
+                        <p class="prize-label">PRIZE POOL</p>
+                        <span class="badge">Cross-Platform</span>
+                        <span class="badge">EU</span>
+                        <h3 class="tournament-title">Respawn Cup: 4v4 Hardpoint</h3>
+                        <ul class="info-list">
+                            <li>Entry: £5 per player</li>
+                            <li>Skill: All skills</li>
+                            <li>Format: Best of 3</li>
+                            <li>Starts: Saturday 7pm</li>
+                            <li>Teams: 6 of 8 joined</li>
+                        </ul>
+                        <details>
+                            <summary>Rules</summary>
+                            <ol>
+                                <li>Play 4v4 Hardpoint in a Black Ops 7 private match using competitive settings.</li>
+                                <li>Agree on three Hardpoint maps and their order before the first map.</li>
+                                <li>Hold the uncontested hill to score. Reach 250 points or lead when time expires to win the map.</li>
+                                <li>Win two maps to advance. Both captains record the final scores.</li>
+                            </ol>
+                        </details>
+                    </div>
+                </article>
+
+                <article class="card tournament-card" id="tactical-cup">
+                    <img class="tournament-image" src="images/valorant.png" alt="Valorant">
+                    <div class="tournament-body">
+                        <p class="prize">£50</p>
+                        <p class="prize-label">PRIZE POOL</p>
+                        <span class="badge">PC</span>
+                        <span class="badge">EU</span>
+                        <h3 class="tournament-title">Tactical Cup: 5v5</h3>
+                        <ul class="info-list">
+                            <li>Entry: £5 per player</li>
+                            <li>Skill: All skills</li>
+                            <li>Format: Best of 1</li>
+                            <li>Starts: Sunday 6pm</li>
+                            <li>Teams: 3 of 8 joined</li>
+                        </ul>
+                        <details>
+                            <summary>Rules</summary>
+                            <ol>
+                                <li>Play standard 5v5 on PC. Swap attack and defence after 12 rounds.</li>
+                                <li>Choose one map and enable win-by-two overtime in the custom lobby.</li>
+                                <li>Win 13 rounds in regulation to advance. At 12–12, alternate sides each round until one team leads by two.</li>
+                            </ol>
+                        </details>
+                    </div>
+                </article>
+
+                <article class="card tournament-card" id="drop-zone">
+                    <img class="tournament-image" src="images/warzone.png" alt="Warzone">
+                    <div class="tournament-body">
+                        <p class="prize">£120</p>
+                        <p class="prize-label">PRIZE POOL</p>
+                        <span class="badge">Cross-Platform</span>
+                        <span class="badge">EU</span>
+                        <h3 class="tournament-title">Drop Zone: Quads Kill Race</h3>
+                        <ul class="info-list">
+                            <li>Entry: £5 per player</li>
+                            <li>Skill: Intermediate</li>
+                            <li>Format: 3 games</li>
+                            <li>Starts: Saturday 9pm</li>
+                            <li>Teams: 5 of 6 joined</li>
+                        </ul>
+                        <details>
+                            <summary>Rules</summary>
+                            <ol>
+                                <li>Each squad queues for three consecutive Battle Royale Quads games. Count the first three games after the agreed start.</li>
+                                <li>Add the four players’ scoreboard kills after each game. Each kill earns one point. Assists, downs and placement earn none.</li>
+                                <li>Highest total wins. Tied squads play one more Quads game and compare kills, repeating if still tied.</li>
+                            </ol>
+                        </details>
+                    </div>
+                </article>
+
+                <article class="card tournament-card" id="siege-showdown">
+                    <img class="tournament-image" src="images/r6.png" alt="Rainbow Six Siege">
+                    <div class="tournament-body">
+                        <p class="prize">£60</p>
+                        <p class="prize-label">PRIZE POOL</p>
+                        <span class="badge">Cross-Platform</span>
+                        <span class="badge">EU</span>
+                        <h3 class="tournament-title">Siege Showdown: 5v5</h3>
+                        <ul class="info-list">
+                            <li>Entry: £3 per player</li>
+                            <li>Skill: All skills</li>
+                            <li>Format: Best of 1</li>
+                            <li>Starts: Thursday 8pm</li>
+                            <li>Teams: 2 of 8 joined</li>
+                        </ul>
+                        <details>
+                            <summary>Rules</summary>
+                            <ol>
+                                <li>Play one custom 5v5 Bomb map.</li>
+                                <li>Captains take turns banning maps until one remains. Switch attack and defence after six rounds.</li>
+                                <li>Seven rounds win in regulation. At 6–6, play best-of-three overtime, switching sides each round.</li>
+                            </ol>
+                        </details>
+                    </div>
+                </article>
             </div>
-        </header>
-        <main id="main">
-            <section class="page-heading">
-                <p class="eyebrow">02 / COMPETE</p>
-                <h1>Every match starts here.</h1>
-                <p class="intro">Explore example tournaments and priced wager formats, then open the rules to see how each match works.</p>
-            </section>
-            <p class="notice">Demo schedule: these events are fictional. Registration is not available.</p>
-            <section class="event-list section" aria-label="Example tournaments">
-                <article class="event" id="respawn">
-                    <div class="event-label">
-                        <img class="event-image" src="images/call-of-duty.png" width="1024" height="1024" alt="">
-                        01
-                        <br>
-                        <span>4 v 4</span>
-                    </div>
-                    <div>
-                        <span class="tag">CALL OF DUTY</span>
-                        <h2>Respawn Cup</h2>
-                        <p>A team competition focused on objective play, communication and consistency.</p>
-                        <p><strong>Format:</strong> Single elimination &nbsp; / &nbsp; <strong>Series:</strong> Best of three Hardpoint maps</p>
+        </section>
+
+        <section class="section" id="free">
+            <h2>Free Entry</h2>
+            <div class="tournament-grid">
+
+                <article class="card tournament-card" id="duos-cup">
+                    <img class="tournament-image" src="images/rocket-league.png" alt="Rocket League">
+                    <div class="tournament-body">
+                        <p class="prize">£20</p>
+                        <p class="prize-label">PRIZE POOL</p>
+                        <span class="badge">Cross-Platform</span>
+                        <span class="badge badge-yellow">FREE</span>
+                        <h3 class="tournament-title">Duos Cup: 2v2</h3>
+                        <ul class="info-list">
+                            <li>Entry: Free</li>
+                            <li>Skill: Beginner</li>
+                            <li>Format: Best of 5</li>
+                            <li>Starts: Friday 8pm</li>
+                            <li>Teams: 10 of 16 joined</li>
+                        </ul>
                         <details>
-                            <summary>View tournament rules</summary>
+                            <summary>Rules</summary>
                             <ol>
-                                <li>Each team names four starting players.</li>
-                                <li>Teams agree the map order before the series.</li>
-                                <li>The first team to win two maps advances.</li>
-                                <li>Both captains confirm the result after the series.</li>
-                                <li>Players must treat opponents respectfully and follow the agreed game settings.</li>
+                                <li>Play Doubles in a private Soccar match on a standard arena, with bots off and default mutators.</li>
+                                <li>Regulation lasts five minutes. At zero seconds the ball stays live until it touches the ground or a goal is scored. If tied after that play, the next goal wins.</li>
+                                <li>First team to win three games goes through.</li>
                             </ol>
                         </details>
                     </div>
                 </article>
-                <article class="event" id="tactical">
-                    <div class="event-label">
-                        <img class="event-image" src="images/valorant.png" width="1024" height="1024" alt="">
-                        02
-                        <br>
-                        <span>5 v 5</span>
-                    </div>
-                    <div>
-                        <span class="tag">VALORANT</span>
-                        <h2>Tactical Cup</h2>
-                        <p>A competition for teams that enjoy careful planning and coordinated rounds.</p>
-                        <p><strong>Format:</strong> Single elimination &nbsp; / &nbsp; <strong>Series:</strong> Best of one map</p>
+
+                <article class="card tournament-card" id="aim-cup">
+                    <img class="tournament-image" src="images/cs2.png" alt="Counter-Strike 2">
+                    <div class="tournament-body">
+                        <p class="prize">£10</p>
+                        <p class="prize-label">PRIZE POOL</p>
+                        <span class="badge">PC</span>
+                        <span class="badge badge-yellow">FREE</span>
+                        <h3 class="tournament-title">Aim Cup: 1v1</h3>
+                        <ul class="info-list">
+                            <li>Entry: Free</li>
+                            <li>Skill: All skills</li>
+                            <li>Format: First to 10</li>
+                            <li>Starts: Friday 7pm</li>
+                            <li>Players: 12 of 32 joined</li>
+                        </ul>
                         <details>
-                            <summary>View tournament rules</summary>
+                            <summary>Rules</summary>
                             <ol>
-                                <li>Each team names five starting players.</li>
-                                <li>Captains agree on a map and custom match settings.</li>
-                                <li>The team that wins the map advances.</li>
-                                <li>Any disputed result is reviewed before the next match.</li>
+                                <li>Play a custom 1v1 on an aim map with bots off.</li>
+                                <li>Both players use the same agreed weapon and armour on every spawn.</li>
+                                <li>The first player to record ten opponent kills advances.</li>
                             </ol>
                         </details>
                     </div>
                 </article>
-                <article class="event" id="duos">
-                    <div class="event-label">
-                        03
-                        <br>
-                        <span>2 v 2</span>
-                    </div>
-                    <div>
-                        <span class="tag">ROCKET LEAGUE</span>
-                        <h2>Duos Cup</h2>
-                        <p>Find a partner and practise the passing, positioning and teamwork needed to succeed.</p>
-                        <p><strong>Format:</strong> Single elimination &nbsp; / &nbsp; <strong>Series:</strong> Best of five games</p>
+
+                <article class="card tournament-card" id="rookie-cup">
+                    <img class="tournament-image" src="images/call-of-duty.png" alt="Call of Duty">
+                    <div class="tournament-body">
+                        <p class="prize">£20</p>
+                        <p class="prize-label">PRIZE POOL</p>
+                        <span class="badge">Cross-Platform</span>
+                        <span class="badge badge-yellow">FREE</span>
+                        <h3 class="tournament-title">Rookie Cup: 2v2 Search and Destroy</h3>
+                        <ul class="info-list">
+                            <li>Entry: Free</li>
+                            <li>Skill: Beginner</li>
+                            <li>Format: Best of 3</li>
+                            <li>Starts: Wednesday 7pm</li>
+                            <li>Teams: 4 of 16 joined</li>
+                        </ul>
                         <details>
-                            <summary>View tournament rules</summary>
+                            <summary>Rules</summary>
                             <ol>
-                                <li>Each team has two players.</li>
-                                <li>Games use the standard five-minute timer.</li>
-                                <li>A tied game continues into overtime.</li>
-                                <li>The first team to win three games advances.</li>
+                                <li>Rival uses 2v2 Search and Destroy with one life per player per round.</li>
+                                <li>Win six rounds to take a map. After the bomb is planted, defenders must defuse it even if both attackers are out.</li>
+                                <li>First team to win two maps goes through.</li>
                             </ol>
                         </details>
                     </div>
                 </article>
-            </section>
-            <!-- Wager examples reuse the existing card, tag and details styles. -->
-            <section class="section" id="wagers" aria-labelledby="wagers-heading">
-                <div class="section-title">
-                    <div>
-                        <p class="eyebrow">HEAD TO HEAD</p>
-                        <h2 id="wagers-heading">Wager matches.</h2>
-                    </div>
-                    <p>Singles, duos and full squads.</p>
-                </div>
-                <p class="notice">Fictional pricing examples only. No entry, payment or payout is available.</p>
-                <div class="cards">
-                    <!-- Prices are per player; the prize includes both sides' entry fees. -->
-                    <article class="card">
-                        <p class="card-number">01 / SINGLES</p>
-                        <span class="tag">CALL OF DUTY</span>
-                        <h3>1 v 1 Showdown</h3>
-                        <p><strong>&pound;2 entry per player</strong><br>
-        &pound;2 per side &middot; Two sides</p>
-                        <h2>&pound;4 prize pool</h2>
-                        <p>Best of three maps. Winner takes the full pool.</p>
-                        <details>
-                            <summary>View match details</summary>
-                            <ul>
-                                <li>1 player per side.</li>
-                                <li>Agree the maps and match settings before starting.</li>
-                                <li>Both sides confirm the final result.</li>
-                                <li>The &pound;4 example payout is the total for the winning player, including their original entry. No platform fee is included.</li>
-                            </ul>
-                        </details>
-                    </article>
-                    <!-- Prices are per player; the prize includes both sides' entry fees. -->
-                    <article class="card">
-                        <p class="card-number">02 / DUOS</p>
-                        <span class="tag">CALL OF DUTY</span>
-                        <h3>2 v 2 Duos</h3>
-                        <p><strong>&pound;5 entry per player</strong><br>
-        &pound;10 per side &middot; Two sides</p>
-                        <h2>&pound;20 prize pool</h2>
-                        <p>Best of three maps. Winner takes the full pool.</p>
-                        <details>
-                            <summary>View match details</summary>
-                            <ul>
-                                <li>2 players per side.</li>
-                                <li>Agree the maps and match settings before starting.</li>
-                                <li>Both sides confirm the final result.</li>
-                                <li>The &pound;20 example payout is the total for the winning team, including their original entry. No platform fee is included.</li>
-                            </ul>
-                        </details>
-                    </article>
-                    <!-- Prices are per player; the prize includes both sides' entry fees. -->
-                    <article class="card">
-                        <p class="card-number">03 / SQUADS</p>
-                        <span class="tag">CALL OF DUTY</span>
-                        <h3>4 v 4 Squad Match</h3>
-                        <p><strong>&pound;10 entry per player</strong><br>
-        &pound;40 per side &middot; Two sides</p>
-                        <h2>&pound;80 prize pool</h2>
-                        <p>Best of five maps. Winner takes the full pool.</p>
-                        <details>
-                            <summary>View match details</summary>
-                            <ul>
-                                <li>4 players per side.</li>
-                                <li>Agree the maps and match settings before starting.</li>
-                                <li>Both sides confirm the final result.</li>
-                                <li>The &pound;80 example payout is the total for the winning team, including their original entry. No platform fee is included.</li>
-                            </ul>
-                        </details>
-                    </article>
-                </div>
-            </section>
-            <section class="callout">
-                <div>
-                    <h2>See how the teams compare.</h2>
-                    <p>Explore the example standings from our separate practice league.</p>
-                </div>
-                <a class="button outline" href="leaderboards.html">View leaderboard &rarr;</a>
-            </section>
-        </main>
-        <footer>
-            <div class="footer-inner">
-                <a class="logo" href="index.html">
-                    <img src="images/rival-logo.png" width="1983" height="793" alt="Rival — Compete. Conquer. Climb.">
-                </a>
-                <p>Compete. Conquer. Climb.<br>All events, teams and results are fictional examples.</p>
-                <a href="about.html">About Rival &rarr;</a>
             </div>
-        </footer>
-    </body>
+        </section>
+
+        <section class="section" id="elite">
+            <h2>Elite</h2>
+            <p>Bigger prizes for experienced teams. You need 1,000 XP to enter.</p>
+            <div class="tournament-grid">
+
+                <article class="card tournament-card" id="elite-series">
+                    <img class="tournament-image" src="images/call-of-duty.png" alt="Call of Duty">
+                    <div class="tournament-body">
+                        <p class="prize">£400</p>
+                        <p class="prize-label">PRIZE POOL</p>
+                        <span class="badge">Cross-Platform</span>
+                        <span class="badge badge-yellow">ELITE</span>
+                        <h3 class="tournament-title">Elite Series: 4v4 Variant</h3>
+                        <ul class="info-list">
+                            <li>Entry: £25 per player</li>
+                            <li>Skill: Advanced</li>
+                            <li>Format: Best of 5 in Black Ops 7. Play Hardpoint, Search and Destroy, then Overload. If needed, play Hardpoint and then Search and Destroy.</li>
+                            <li>Starts: Sunday 8pm</li>
+                            <li>Teams: 4 of 8 joined</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="card tournament-card" id="pro-league">
+                    <img class="tournament-image" src="images/valorant.png" alt="Valorant">
+                    <div class="tournament-body">
+                        <p class="prize">£250</p>
+                        <p class="prize-label">PRIZE POOL</p>
+                        <span class="badge">PC</span>
+                        <span class="badge badge-yellow">ELITE</span>
+                        <h3 class="tournament-title">Pro League Qualifier: 5v5</h3>
+                        <ul class="info-list">
+                            <li>Entry: £10 per player</li>
+                            <li>Skill: Advanced</li>
+                            <li>Format: Win two standard 5v5 maps. At 12–12 on any map, switch sides each overtime round until one team leads by two.</li>
+                            <li>Starts: Saturday 5pm</li>
+                            <li>Teams: 7 of 8 joined</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="banner">
+                <h2>Want to see how the teams compare?</h2>
+                <p>Check the league standings and this week's top players.</p>
+                <a class="btn btn-black" href="leaderboards.html">View Leaderboards</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-columns">
+            <div class="footer-column">
+                <img class="footer-logo" src="images/rival-logo.png" alt="Rival logo">
+                <p>Compete. Conquer. Climb.<br>A student website. All events, players and prices are fictional.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Compete</h3>
+                <ul>
+                    <li><a href="tournaments.html">Tournaments</a></li>
+                    <li><a href="wagers.html">Wagers</a></li>
+                    <li><a href="leaderboards.html">Leaderboards</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Community</h3>
+                <ul>
+                    <li><a href="games.html">Games</a></li>
+                    <li><a href="teams.html">Teams</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="about.html">About Rival</a></li>
+                    <li><a href="about.html#faq">FAQ</a></li>
+                    <li><a href="about.html#community">Community guide</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="footer-bottom">© 2026 Rival. Not affiliated with any game publisher.</p>
+    </footer>
+
+</body>
 </html>

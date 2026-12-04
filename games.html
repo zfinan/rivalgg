@@ -1,137 +1,229 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Explore competitive gaming, tournament formats and teamwork with Rival.">
-        <title>Games | Rival</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <a class="skip-link" href="#main">Skip to content</a>
-        
-        <header>
-            <div class="header-inner">
-                <a class="logo" href="index.html" aria-label="Rival home">
-                    <img src="images/rival-logo.png" width="1983" height="793" alt="Rival — Compete. Conquer. Climb.">
-                </a>
-                <nav aria-label="Main navigation">
-                    <a href="index.html">Home</a>
-                    <a href="games.html">Games</a>
-                    <a href="wagers.html">Wagers</a>
-                    <a href="tournaments.html">Tournaments</a>
-                    <a href="teams.html">Teams</a>
-                    <a href="leaderboards.html">Leaderboards</a>
-                    <a href="about.html">About</a>
-                </nav>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Choose a game on Rival and see its tournaments and wager matches.">
+    <title>Games | Rival</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <a class="logo" href="index.html">
+                <img src="images/rival-logo.png" alt="Rival logo">
+            </a>
+            <nav class="nav">
+                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link active" href="games.html">Games</a>
+                <a class="nav-link" href="tournaments.html">Tournaments</a>
+                <a class="nav-link" href="wagers.html">Wagers</a>
+                <a class="nav-link" href="leaderboards.html">Leaderboards</a>
+                <a class="nav-link" href="teams.html">Teams</a>
+                <a class="nav-link" href="about.html">About</a>
+            </nav>
+            <img class="profile-button" src="images/profile.png" alt="Profile">
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="page-title">
+            <p class="small-title">Pick your arena</p>
+            <h1>Games</h1>
+            <p>Select a game, then choose how you want to play: a tournament or a head-to-head wager match.</p>
+        </section>
+
+        <section class="section">
+            <div class="game-grid game-grid-large">
+
+                <article class="card game-card" id="call-of-duty">
+                    <img src="images/call-of-duty.png" alt="Call of Duty artwork">
+                    <p class="game-name">Call of Duty</p>
+                    <div class="platforms">
+                        <span class="badge">Cross-Platform</span>
+                        <span class="badge">Team Shooter</span>
+                    </div>
+                    <div class="game-info">
+                        <p>Rival plays Black Ops 7 multiplayer. Hardpoint rewards time on a rotating hill. Search and Destroy gives each player one life per round.</p>
+                        <ul>
+                            <li>Rotate before the next Hardpoint opens</li>
+                            <li>Control spawns so teammates can reach the hill</li>
+                            <li>In Search and Destroy, defend the bomb after planting it</li>
+                        </ul>
+                        <div class="button-row">
+                            <a class="btn btn-yellow btn-small" href="tournaments.html#respawn-cup">Tournaments</a>
+                            <a class="btn btn-outline btn-small" href="wagers.html#cod-duel">Wagers</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card game-card" id="warzone">
+                    <img src="images/warzone.png" alt="Warzone artwork">
+                    <p class="game-name">Warzone</p>
+                    <div class="platforms">
+                        <span class="badge">Cross-Platform</span>
+                        <span class="badge">Battle Royale</span>
+                    </div>
+                    <div class="game-info">
+                        <p>In Battle Royale, the last squad alive wins the lobby. Rival scores its kill races separately, using the kills shown on the final scoreboard.</p>
+                        <ul>
+                            <li>Plan a route into the next safe zone</li>
+                            <li>Use cash at Buy Stations to bring teammates back</li>
+                            <li>Finish each scored game and record the squad result</li>
+                        </ul>
+                        <div class="button-row">
+                            <a class="btn btn-yellow btn-small" href="tournaments.html#drop-zone">Tournaments</a>
+                            <a class="btn btn-outline btn-small" href="wagers.html#wz-race">Wagers</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card game-card" id="valorant">
+                    <img src="images/valorant.png" alt="Valorant artwork">
+                    <p class="game-name">Valorant</p>
+                    <div class="platforms">
+                        <span class="badge">PC</span>
+                        <span class="badge">Tactical Shooter</span>
+                    </div>
+                    <div class="game-info">
+                        <p>Rival runs PC matches. In standard 5v5, attackers try to detonate the Spike and defenders can defuse it. Teams switch sides after 12 rounds.</p>
+                        <ul>
+                            <li>Crosshair placement</li>
+                            <li>Combine agent abilities to take or retake a site</li>
+                            <li>Coordinate purchases so the team can buy together</li>
+                        </ul>
+                        <div class="button-row">
+                            <a class="btn btn-yellow btn-small" href="tournaments.html#tactical-cup">Tournaments</a>
+                            <a class="btn btn-outline btn-small" href="wagers.html#val-duel">Wagers</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card game-card" id="cs2">
+                    <img src="images/cs2.png" alt="Counter-Strike 2 artwork">
+                    <p class="game-name">Counter-Strike 2</p>
+                    <div class="platforms">
+                        <span class="badge">PC</span>
+                        <span class="badge">Tactical Shooter</span>
+                    </div>
+                    <div class="game-info">
+                        <p>In 5v5 bomb defusal, teams switch sides after 12 rounds. Attackers can win by detonating the bomb. Once it is planted, defenders must defuse it to win.</p>
+                        <ul>
+                            <li>Crosshair placement</li>
+                            <li>Coordinate weapon and armour purchases</li>
+                            <li>Time flashes and smokes with a teammate taking space</li>
+                        </ul>
+                        <div class="button-row">
+                            <a class="btn btn-yellow btn-small" href="tournaments.html#aim-cup">Tournaments</a>
+                            <a class="btn btn-outline btn-small" href="wagers.html#cs2-aim">Wagers</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card game-card" id="r6">
+                    <img src="images/r6.png" alt="Rainbow Six Siege artwork">
+                    <p class="game-name">Rainbow Six Siege</p>
+                    <div class="platforms">
+                        <span class="badge">Cross-Platform</span>
+                        <span class="badge">Tactical Shooter</span>
+                    </div>
+                    <div class="game-info">
+                        <p>Competitive Siege uses 5v5 Bomb. Attackers carry a defuser to one of two sites. Once planted, defenders must disable it before it finishes.</p>
+                        <ul>
+                            <li>Scout the site with drones</li>
+                            <li>Use reinforcements and gadgets to shape the defence</li>
+                            <li>Protect the teammate planting the defuser</li>
+                        </ul>
+                        <div class="button-row">
+                            <a class="btn btn-yellow btn-small" href="tournaments.html#siege-showdown">Tournaments</a>
+                            <a class="btn btn-outline btn-small" href="wagers.html#r6-duel">Wagers</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card game-card" id="rocket-league">
+                    <img src="images/rocket-league.png" alt="Rocket League artwork">
+                    <p class="game-name">Rocket League</p>
+                    <div class="platforms">
+                        <span class="badge">Cross-Platform</span>
+                        <span class="badge">Sports</span>
+                    </div>
+                    <div class="game-info">
+                        <p>Rival plays standard Soccar in Duel (1v1), Doubles (2v2) and Standard (3v3). Each game has five minutes of regulation. The next goal wins in overtime.</p>
+                        <ul>
+                            <li>Decide who challenges at kick-off</li>
+                            <li>Collect small boost pads to stay in the play</li>
+                            <li>In team games, rotate back when a teammate challenges</li>
+                        </ul>
+                        <div class="button-row">
+                            <a class="btn btn-yellow btn-small" href="tournaments.html#duos-cup">Tournaments</a>
+                            <a class="btn btn-outline btn-small" href="wagers.html#rl-duel">Wagers</a>
+                        </div>
+                    </div>
+                </article>
             </div>
-        </header>
-        <main id="main">
-            <section class="page-heading">
-                <p class="eyebrow">01 / DISCOVER</p>
-                <h1>Choose your game.</h1>
-                <p class="intro">Different games. Different challenges. Find a style that suits you.</p>
-            </section>
-            <section class="cards section" aria-label="Game guides">
-                <article class="card game" id="call-of-duty">
-                    <img class="game-image" src="images/call-of-duty.png" width="1024" height="1024" alt="Call of Duty artwork" loading="lazy">
-                    <span class="tag">TEAM SHOOTER</span>
-                    <h2>Call of Duty</h2>
-                    <p>Fast movement, map awareness and communication all matter in a coordinated team.</p>
-                    <h3>Skills to develop</h3>
-                    <ul>
-                        <li>Communicating enemy positions</li>
-                        <li>Controlling useful areas of the map</li>
-                        <li>Playing around the objective</li>
-                    </ul>
-                    <a href="tournaments.html#respawn">Explore our Respawn Cup</a>
-                </article>
-                <article class="card game" id="valorant">
-                    <img class="game-image" src="images/valorant.png" width="1024" height="1024" alt="Valorant artwork" loading="lazy">
-                    <span class="tag">TACTICAL SHOOTER</span>
-                    <h2>Valorant</h2>
-                    <p>A tactical shooter combining accurate aim with agents who have different abilities.</p>
-                    <h3>Skills to develop</h3>
-                    <ul>
-                        <li>Crosshair placement</li>
-                        <li>Coordinating abilities</li>
-                        <li>Making decisions as a team</li>
-                    </ul>
-                    <a href="tournaments.html#tactical">Explore our Tactical Cup</a>
-                </article>
-                <article class="card game" id="cs2">
-                    <img class="game-image" src="images/cs2.png" width="447" height="447" alt="Counter-Strike 2 artwork" loading="lazy">
-                    <span class="tag">TACTICAL SHOOTER</span>
-                    <h2>Counter-Strike 2</h2>
-                    <p>Work with your team to control space and make each round count.</p>
-                    <h3>Skills to develop</h3>
-                    <ul>
-                        <li>Crosshair placement</li>
-                        <li>Clear callouts</li>
-                        <li>Coordinating utility</li>
-                    </ul>
-                    <a href="teams.html">Explore teamwork</a>
-                </article>
-                <article class="card game" id="r6">
-                    <img class="game-image" src="images/r6.png" width="1024" height="1024" alt="Rainbow Six Siege artwork" loading="lazy">
-                    <span class="tag">TACTICAL SHOOTER</span>
-                    <h2>Rainbow Six Siege</h2>
-                    <p>Plan your approach and coordinate with teammates around the objective.</p>
-                    <h3>Skills to develop</h3>
-                    <ul>
-                        <li>Gathering information</li>
-                        <li>Choosing useful positions</li>
-                        <li>Working together</li>
-                    </ul>
-                    <a href="teams.html">Explore teamwork</a>
-                </article>
-                <article class="card game" id="warzone">
-                    <img class="game-image" src="images/warzone.png" width="1024" height="1024" alt="Warzone artwork" loading="lazy">
-                    <span class="tag">BATTLE ROYALE</span>
-                    <h2>Warzone</h2>
-                    <p>Stay together, plan your rotations and adapt as the playable area changes.</p>
-                    <h3>Skills to develop</h3>
-                    <ul>
-                        <li>Map awareness</li>
-                        <li>Managing resources</li>
-                        <li>Squad communication</li>
-                    </ul>
-                    <a href="teams.html">Explore teamwork</a>
-                </article>
-                <article class="card game" id="rocket-league">
-                    <img class="game-image" src="images/rocket-league.png" width="1024" height="1024" alt="Rocket-league artwork" loading="lazy">
-                    <span class="tag">BATTLE ROYALE</span>
-                    <h2>Rocket League</h2>
-                    <p>Stay together, plan your rotations and adapt as the playable area changes.</p>
-                    <h3>Skills to develop</h3>
-                    <ul>
-                        <li>Movement</li>
-                        <li>Managing boost ability</li>
-                        <li>Teamwork</li>
-                    </ul>
-                    <a href="teams.html">Explore teamwork</a>
-                </article>
-            </section>
-            <section class="section">
-                <h2>Learn more from the creators.</h2>
-                <div class="link-row">
-                    <a href="https://www.callofduty.com/">Call of Duty official website</a>
-                    <a href="https://playvalorant.com/">Valorant official website</a>
-                    <a href="https://www.rocketleague.com/">Rocket League official website</a>
-                    <a href="https://www.callofduty.com/uk/en/warzone">Warzone official website</a>
-                    <a href="https://www.ubisoft.com/en-gb/game/rainbow-six/siege">Rainbow Six Siege official website</a>
-                    <a href="https://www.counter-strike.net/cs2">CS2 official website</a>
+        </section>
+
+        <section class="section">
+            <div class="card box">
+                <h2>Learn more from the creators</h2>
+                <div class="filter-bar">
+                    <a class="filter-link" href="https://www.callofduty.com/uk/en">Call of Duty</a>
+                    <a class="filter-link" href="https://www.callofduty.com/uk/en/warzone">Warzone</a>
+                    <a class="filter-link" href="https://playvalorant.com/en-gb/">Valorant</a>
+                    <a class="filter-link" href="https://www.counter-strike.net/cs2">Counter-Strike 2</a>
+                    <a class="filter-link" href="https://www.ubisoft.com/en-gb/game/rainbow-six/siege">Rainbow Six Siege</a>
+                    <a class="filter-link" href="https://www.rocketleague.com/">Rocket League</a>
                 </div>
-            </section>
-        </main>
-        <footer>
-            <div class="footer-inner">
-                <a class="logo" href="index.html">
-                    <img src="images/rival-logo.png" width="1983" height="793" alt="Rival — Compete. Conquer. Climb.">
-                </a>
-                <p>Compete. Conquer. Climb.<br>All events, teams and results are fictional examples.</p>
-                <a href="about.html">About Rival</a>
             </div>
-        </footer>
-    </body>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-columns">
+            <div class="footer-column">
+                <img class="footer-logo" src="images/rival-logo.png" alt="Rival logo">
+                <p>Compete. Conquer. Climb.<br>A student website. All events, players and prices are fictional.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Compete</h3>
+                <ul>
+                    <li><a href="tournaments.html">Tournaments</a></li>
+                    <li><a href="wagers.html">Wagers</a></li>
+                    <li><a href="leaderboards.html">Leaderboards</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Community</h3>
+                <ul>
+                    <li><a href="games.html">Games</a></li>
+                    <li><a href="teams.html">Teams</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="about.html">About Rival</a></li>
+                    <li><a href="about.html#faq">FAQ</a></li>
+                    <li><a href="about.html#community">Community guide</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-games">
+            <h3>Official game websites</h3>
+            <ul>
+                <li><a href="https://www.callofduty.com/uk/en">Call of Duty</a></li>
+                <li><a href="https://playvalorant.com/en-gb/">Valorant</a></li>
+                <li><a href="https://www.callofduty.com/uk/en/warzone">Warzone</a></li>
+                <li><a href="https://www.ubisoft.com/en-gb/game/rainbow-six/siege">Rainbow Six Siege</a></li>
+                <li><a href="https://www.counter-strike.net/cs2">Counter-Strike 2</a></li>
+                <li><a href="https://www.rocketleague.com/">Rocket League</a></li>
+            </ul>
+        </div>
+        <p class="footer-bottom">© 2026 Rival. Not affiliated with any game publisher.</p>
+    </footer>
+
+</body>
 </html>
