@@ -11,6 +11,62 @@ body {
     line-height: 1.6;
 }
 
+/*
+ * Page background images. Add one of the bg-* classes to <body> to use one.
+ * The image sits on a fixed layer behind the page (so it never tiles on long pages)
+ * and is tinted with the page colour so text stays easy to read on top of it.
+ * Pages without a bg-* class keep the plain #101010 background.
+ */
+.bg-index,
+.bg-games,
+.bg-leaderboards,
+.bg-teams,
+.bg-tournaments,
+.bg-wagers {
+    --bg-tint: linear-gradient(rgba(16, 16, 16, 0.75), rgba(16, 16, 16, 0.75));
+}
+
+.bg-index::before,
+.bg-games::before,
+.bg-leaderboards::before,
+.bg-teams::before,
+.bg-tournaments::before,
+.bg-wagers::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background-color: #101010;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    pointer-events: none;
+}
+
+.bg-index::before {
+    background-image: var(--bg-tint), url("images/index-background.jpg");
+}
+
+.bg-games::before {
+    background-image: var(--bg-tint), url("images/games-background.png");
+}
+
+.bg-leaderboards::before {
+    background-image: var(--bg-tint), url("images/leaderboards-background.png");
+}
+
+.bg-teams::before {
+    background-image: var(--bg-tint), url("images/teams-background.png");
+}
+
+.bg-tournaments::before {
+    background-image: var(--bg-tint), url("images/tournaments-background.png");
+}
+
+.bg-wagers::before {
+    background-image: var(--bg-tint), url("images/wagers-background.png");
+}
+
 h1, h2, h3 {
     color: #ffffff;
     margin-top: 0;
@@ -147,7 +203,8 @@ img {
 
 .logo img {
     display: block;
-    width: 160px;
+    width: 180px;
+    margin-left: 12px;
 }
 
 .nav {
@@ -157,7 +214,6 @@ img {
     margin-left: auto;
 }
 
-/* Profile picture shown in the top right of every page (display only, not a link) */
 .profile-button {
     display: block;
     flex-shrink: 0;
@@ -190,6 +246,48 @@ img {
     border-left: 4px solid #ffbf00;
     padding: 12px 18px;
     margin: 20px 0;
+}
+
+/* 18+ responsible gambling warning (wagers page only) */
+.gambling-warning {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background-color: #2a1212;
+    border: 1px solid #e53935;
+    border-left-width: 4px;
+    border-radius: 4px;
+    padding: 14px 18px;
+    margin: 20px 0;
+}
+
+.gambling-warning p {
+    margin: 0;
+    color: #ffffff;
+}
+
+.gambling-warning a {
+    color: #ff6b6b;
+    font-weight: bold;
+}
+
+.gambling-warning a:hover {
+    color: #ffffff;
+}
+
+.age-badge {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    border: 3px solid #e53935;
+    border-radius: 50%;
+    background-color: #e53935;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
 }
 
 .hero {
