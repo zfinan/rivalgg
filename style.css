@@ -80,27 +80,27 @@ body::before {
 }
 
 .bg-index::before {
-    background-image: var(--bg-tint), url("images/index-background.png");
+    background-image: var(--bg-tint), url("images/index-background.jpg");
 }
 
 .bg-games::before {
-    background-image: var(--bg-tint), url("images/games-background.png");
+    background-image: var(--bg-tint), url("images/games-background.jpg");
 }
 
 .bg-leaderboards::before {
-    background-image: var(--bg-tint), url("images/leaderboards-background.png");
+    background-image: var(--bg-tint), url("images/leaderboards-background.jpg");
 }
 
 .bg-teams::before {
-    background-image: var(--bg-tint), url("images/teams-background.png");
+    background-image: var(--bg-tint), url("images/teams-background.jpg");
 }
 
 .bg-tournaments::before {
-    background-image: var(--bg-tint), url("images/tournaments-background.png");
+    background-image: var(--bg-tint), url("images/tournaments-background.jpg");
 }
 
 .bg-wagers::before {
-    background-image: var(--bg-tint), url("images/wagers-background.png");
+    background-image: var(--bg-tint), url("images/wagers-background.jpg");
 }
 
 .container {
