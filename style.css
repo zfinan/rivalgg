@@ -61,6 +61,12 @@ a:hover {
     color: #ffffff;
 }
 
+a:focus-visible,
+summary:focus-visible {
+    outline: 3px solid var(--yellow);
+    outline-offset: 3px;
+}
+
 img {
     max-width: 100%;
     height: auto;
@@ -434,6 +440,10 @@ a.game-card:hover,
     gap: 20px;
 }
 
+.tournament-grid:has(details[open]) {
+    align-items: flex-start;
+}
+
 .tournament-card {
     width: calc(25% - 15px);
 }
@@ -489,7 +499,9 @@ a.game-card:hover,
 
 .game-name {
     color: #ffffff;
+    font-size: inherit;
     font-weight: bold;
+    line-height: inherit;
     padding: 10px 12px 4px;
     margin: 0;
 }
